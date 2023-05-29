@@ -20,4 +20,5 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/main.kt
 https://github.com/amandaanaju23/cadernoJava/blob/main/3condicaokt
 
 # 5- Operadores matemáticos Kotlin
+https://github.com/amandaanaju23/cadernoJava/blob/main/opmatematicos
 
