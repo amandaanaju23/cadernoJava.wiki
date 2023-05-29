@@ -15,3 +15,9 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/Main.java
 
  # 3- Kotlin 
 https://github.com/amandaanaju23/cadernoJava/blob/main/main.kt
+
+# 4- Condicao if else Kotlin
+https://github.com/amandaanaju23/cadernoJava/blob/main/3condicaokt
+
+# 5- Operadores matemáticos Kotlin
+
