@@ -25,4 +25,5 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/opmatematicos
 # 6- Classes em Kotlin
 
 # 7- Classes em Java
+https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesJava
 
