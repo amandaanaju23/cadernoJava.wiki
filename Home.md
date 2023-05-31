@@ -23,6 +23,7 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/3condicaokt
 https://github.com/amandaanaju23/cadernoJava/blob/main/opmatematicos
 
 # 6- Classes em Kotlin
+https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesKotlin
 
 # 7- Classes em Java
 https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesJava
