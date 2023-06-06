@@ -28,8 +28,8 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesKotlin
 # 7- Classes em Java
 https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesJava
 
-# 8- Metodos
+# 8- Metodos Java
 https://github.com/amandaanaju23/cadernoJava/blob/main/metodosjava
 
-# 9- Variaveis booleana
+# 9- Variaveis booleana Kotlin
 https://github.com/amandaanaju23/cadernoJava/blob/main/variaveisbooleana.kt
