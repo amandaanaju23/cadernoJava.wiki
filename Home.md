@@ -31,3 +31,5 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesJava
 # 8- Metodos
 https://github.com/amandaanaju23/cadernoJava/blob/main/metodosjava
 
+# 9- Variaveis booleana
+https://github.com/amandaanaju23/cadernoJava/blob/main/variaveisbooleana.kt
