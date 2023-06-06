@@ -33,3 +33,6 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/metodosjava
 
 # 9- Variaveis booleana Kotlin
 https://github.com/amandaanaju23/cadernoJava/blob/main/variaveisbooleana.kt
+
+# 10- Funções Kotlin
+https://github.com/amandaanaju23/cadernoJava/blob/main/funcoeskotlin.kt
