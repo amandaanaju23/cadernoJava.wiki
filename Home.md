@@ -28,3 +28,6 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesKotlin
 # 7- Classes em Java
 https://github.com/amandaanaju23/cadernoJava/blob/main/ClassesJava
 
+# 8- Metodos
+https://github.com/amandaanaju23/cadernoJava/blob/main/metodosjava
+
