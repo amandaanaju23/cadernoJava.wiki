@@ -36,3 +36,6 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/variaveisbooleana.kt
 
 # 10- Funções Kotlin
 https://github.com/amandaanaju23/cadernoJava/blob/main/funcoeskotlin.kt
+
+# 11- Funções Kotlin (passando parâmetros e retornando)
+https://github.com/amandaanaju23/cadernoJava/blob/main/funcoes3k.kt
