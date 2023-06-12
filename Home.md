@@ -39,3 +39,6 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/funcoeskotlin.kt
 
 # 11- Funções Kotlin (passando parâmetros e retornando)
 https://github.com/amandaanaju23/cadernoJava/blob/main/funcoes3k.kt
+
+# 12- Classes em Kotlin2
+https://github.com/amandaanaju23/cadernoJava/blob/main/classesk2
