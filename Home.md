@@ -45,3 +45,6 @@ https://github.com/amandaanaju23/cadernoJava/blob/main/classesk2
 
 # 13- Input em Kotlin
 https://github.com/amandaanaju23/cadernoJava/blob/main/input.kt
+
+# 14- Equação segundo grau Kotlin
+https://github.com/amandaanaju23/cadernoJava/blob/main/equa%C3%A7%C3%A3o2grau.kt
